@@ -1,0 +1,6 @@
+{
+  "name": "Granero La Economía — Capacitación Contable",
+  "description": "Plataforma interactiva de capacitación, simulación práctica y evaluación en contabilidad básica para el personal de Granero La Economía.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
